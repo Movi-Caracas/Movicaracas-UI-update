@@ -19,11 +19,16 @@ Trabajamos por **módulos aislados**:
 
 | ID | Funcionalidad | Origen | Destino | Estado | Responsable |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `F-01` | Autenticación / Perfil Pasajero | `movi-caracas-organizado-fix.html` | `frontend/assets/js/legacy-modules/auth.js` | 🔄 Base Modular Creada | `@equipo` |
+| `F-01` | Autenticación / Perfil Pasajero y Sesiones PBKDF2 | `movi-unc-piloto` (`functions/_lib/auth.js`, `functions/api/auth/*`, `src/core.jsx`) | `frontend/assets/js/legacy-modules/auth.js` + `backend/src/routes/auth.js` + `supabase/migrations/002_legacy_auth_sessions.sql` | ✅ Integrado | `@equipo` |
 | `F-02` | Validación y Controles UI | `movi-caracas-organizado-fix.html` | `frontend/assets/js/ui.js` | ✅ Integrado | `@equipo` |
-| `F-03` | Cliente API / Supabase & Railway | `movi-caracas-organizado-fix.html` | `frontend/assets/js/legacy-modules/api.js` | 🔄 Base Modular Creada | `@equipo` |
-| `F-04` | Sincronización de Lotes / Telemetría | `movi-caracas-organizado-fix.html` | `frontend/assets/js/legacy-modules/telemetry.js` | 🔄 Base Modular Creada | `@equipo` |
+| `F-03` | Cliente API / Supabase & Railway | `movi-unc-piloto` (`functions/api/*`, `src/core.jsx`) | `frontend/assets/js/legacy-modules/api.js` | ✅ Integrado | `@equipo` |
+| `F-04` | Sincronización de Lotes / Telemetría GPS + BLE `BUS_GPS` | `movi-unc-piloto` (`src/gps-ble.jsx`, `backend/migrations/002_gps_telemetry_supabase.sql`) | `frontend/assets/js/legacy-modules/telemetry.js` + `supabase/migrations/003_gps_telemetry.sql` | ✅ Integrado | `@equipo` |
 | `F-05` | Dataset GeoJSON Caracas / Metro | `movi-caracas-organizado-fix.html` | `frontend/assets/js/mc-data.js` + `data/geojson/` | ✅ Extraído | `@equipo` |
+| `F-06` | Aforo Transaccional, Paradas Solicitadas y Geofencing GPS | `movi-unc-piloto` (`backend/app/services/occupancy.py`, `src/core.jsx`, `001_transactional_occupancy.sql`) | `frontend/assets/js/legacy-modules/occupancy.js` + `backend/src/services/occupancy.js` + `backend/src/routes/occupancy.js` + `supabase/migrations/004_transactional_occupancy.sql` | ✅ Integrado | `@equipo` |
+| `F-07` | Pases QR HMAC-SHA256 (`MUNC2`/`MUNC1`), Lector HID y Padrón CSV | `movi-unc-piloto` (`src/core.jsx`) | `frontend/assets/js/legacy-modules/qr-validation.js` | ✅ Integrado | `@equipo` |
+| `F-08` | Planificador de Rutas, ETA y Parser Fonético de Destinos | `movi-unc-piloto` (`src/destination-parser.jsx`, `src/route-planner.jsx`) | `frontend/assets/js/legacy-modules/route-planner.js` | ✅ Integrado | `@equipo` |
+| `F-09` | Navegación Híbrida por Voz (Web Speech + Transcripción) | `movi-unc-piloto` (`src/voice-service.jsx`) | `frontend/assets/js/legacy-modules/voice.js` | ✅ Integrado | `@equipo` |
+| `F-10` | Asistente IA FAQ Seguro + OpenRouter | `movi-unc-piloto` (`functions/_lib/ai/*`, `functions/api/ai/assist.js`) | `frontend/assets/js/legacy-modules/ai-assist.js` + `backend/src/lib/aiFaq.js` + `backend/src/routes/ai.js` | ✅ Integrado | `@equipo` |
 
 ---
 

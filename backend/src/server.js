@@ -9,6 +9,9 @@ import { cacheGet, cacheSet } from './lib/redis.js';
 import { queryRoutesByBbox, supabaseRequest } from './lib/supabase.js';
 import { processGeoJSONUpload } from './worker.js';
 import { orchestrateTask } from '../../agents/orchestrator/index.js';
+import { createAuthRouter } from './routes/auth.js';
+import { createOccupancyRouter } from './routes/occupancy.js';
+import { createAiRouter } from './routes/ai.js';
 
 const app = express();
 const PORT = Number(process.env.PORT || 3000);
@@ -68,6 +71,10 @@ app.post('/api/telemetry/batch', async (req, res) => {
   }
   return res.status(201).json({ inserted: records.length });
 });
+
+app.use('/api/auth', createAuthRouter());
+app.use('/api/v1', createOccupancyRouter());
+app.use('/api/ai', createAiRouter());
 
 app.post('/api/orchestrator', async (req, res) => {
   try {
