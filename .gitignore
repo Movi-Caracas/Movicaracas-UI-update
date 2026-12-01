@@ -1,0 +1,31 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Node / Backend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+dist/
+build/
+
+# Python / Datos temporales
+__pycache__/
+*.pyc
+.venv/
+
+# Supabase local
+.branches/
+.temp/
+supabase/.temp/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

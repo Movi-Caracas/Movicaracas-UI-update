@@ -1,0 +1,47 @@
+/* Design Tokens Movi-Caracas + Alias Guía Visual */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --color-primary: var(--brand);
+  --color-secondary: var(--ok);
+  --color-bg: var(--bg);
+  --color-surface: var(--card);
+  --color-text: var(--ink);
+  --color-muted: var(--muted);
+}
+/* Layout: barra de control fija + teléfono del pasajero junto al kit del autobús (pantalla dividida) */
+:root{
+  --bg:#F4F7F6; --card:#FFFFFF; --card2:#EDF3F1; --ink:#0B1F1A; --muted:#4A625D; --line:#DAE6E2;
+  --brand:#0A7F6E; --brand-deep:#0B5952; --brand-soft:#DCF3EE; --onbrand:#FFFFFF;
+  --ok:#10B981; --ok-ink:#047857; --ok-soft:#DBF6EB;
+  --warn:#F59E0B; --warn-ink:#B45309; --warn-soft:#FDF0D3;
+  --bad:#DC2626; --bad-ink:#B91C1C; --bad-soft:#FBE1E1;
+  --blue:#1E40AF; --blue-soft:#E1E8FA; --orange:#F97316; --orange-soft:#FDE8D8;
+  --hero-a:#0A4A45; --hero-b:#0F8B7A; --hero-ink:#FFFFFF;
+  --mtn1:#2E7A59; --mtn2:#1D5B44; --mtn3:#5FA57B; --city:#E3F1EC; --cloud:#FFFFFF;
+  --shadow:rgba(9,60,55,.26); --bezel:#0B1514; --device:#0C1A19; --device-ink:#DDF7F1;
+  --map-bg:#E7EFEB; --mz1:#CDEBE3; --mz2:#D7E1FA; --mz3:#E6DCF9; --mz4:#FAE7CB; --mz5:#D9EFCF;
+  --mz-edge:#9DB7B1; --avila:#B9DDB0; --river:#86C3E3; --road:#FFFFFF; --road-edge:#C3D3CE; --node:#FFFFFF; --node-edge:#2D4744; --r-edge:#BFCDC8; --r-main:#F3BE63; --r-main-edge:#D49A3C; --r-std:#FFFFFF; --r-minor:#FBFDFC; --mask:#DDE5E2;
+  --f-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#071312; --card:#0F1F1E; --card2:#132725; --ink:#E2F1EE; --muted:#8CA6A2; --line:#21403B;
+  --brand:#2CC9AF; --brand-deep:#0E6F64; --brand-soft:#123631; --onbrand:#03211D;
+  --ok:#34D399; --ok-ink:#6EE7B7; --ok-soft:#0E3127; --warn:#FBBF24; --warn-ink:#FCD34D; --warn-soft:#392B0C;
+  --bad:#F87171; --bad-ink:#FCA5A5; --bad-soft:#3A1616; --blue:#7B9AF7; --blue-soft:#18244A; --orange:#FB923C; --orange-soft:#3A2210;
+  --hero-a:#052B28; --hero-b:#0B5C52; --mtn1:#1C5240; --mtn2:#123A2C; --mtn3:#2A6A4B; --city:#9DBDB6; --cloud:#CFE3DF;
+  --shadow:rgba(0,0,0,.55); --map-bg:#0C1B1A; --mz1:#11302B; --mz2:#162443; --mz3:#231A3B; --mz4:#33270F; --mz5:#172F18;
+  --mz-edge:#355A54; --avila:#163823; --river:#2B6888; --road:#2A3F3C; --road-edge:#18302C; --node:#0F1F1E; --node-edge:#CFE6E1; --r-edge:#081211; --r-main:#8C6B2E; --r-main-edge:#4C3A17; --r-std:#3A5551; --r-minor:#25403C; --mask:#040B0A;
+  color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#071312; --card:#0F1F1E; --card2:#132725; --ink:#E2F1EE; --muted:#8CA6A2; --line:#21403B;
+  --brand:#2CC9AF; --brand-deep:#0E6F64; --brand-soft:#123631; --onbrand:#03211D;
+  --ok:#34D399; --ok-ink:#6EE7B7; --ok-soft:#0E3127; --warn:#FBBF24; --warn-ink:#FCD34D; --warn-soft:#392B0C;
+  --bad:#F87171; --bad-ink:#FCA5A5; --bad-soft:#3A1616; --blue:#7B9AF7; --blue-soft:#18244A; --orange:#FB923C; --orange-soft:#3A2210;
+  --hero-a:#052B28; --hero-b:#0B5C52; --mtn1:#1C5240; --mtn2:#123A2C; --mtn3:#2A6A4B; --city:#9DBDB6; --cloud:#CFE3DF;
+  --shadow:rgba(0,0,0,.55); --map-bg:#0C1B1A; --mz1:#11302B; --mz2:#162443; --mz3:#231A3B; --mz4:#33270F; --mz5:#172F18;
+  --mz-edge:#355A54; --avila:#163823; --river:#2B6888; --road:#2A3F3C; --road-edge:#18302C; --node:#0F1F1E; --node-edge:#CFE6E1; --r-edge:#081211; --r-main:#8C6B2E; --r-main-edge:#4C3A17; --r-std:#3A5551; --r-minor:#25403C; --mask:#040B0A;
+  color-scheme:dark }
